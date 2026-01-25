@@ -80,7 +80,7 @@ cookie.onclick = function() {
     }
     
     // Добавляем эффект "пульсации" при клике
-    cookie.style.transform = 'scale(1.2)';
+    cookie.style.transform = 'scale(1.1)';
     setTimeout(() => {
         cookie.style.transform = 'scale(1)';
     }, 100);
