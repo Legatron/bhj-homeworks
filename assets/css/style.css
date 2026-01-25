@@ -64,7 +64,7 @@ input:focus {
 }
 
 .card {
-  width: 400px;
+  width: 410px; /* Увеличил, иначе таймер перескакивал на другую строку*/
   padding: 20px 30px;
   margin: 0 auto 30px;
   background-color: #fff;
